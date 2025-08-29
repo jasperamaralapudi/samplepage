@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Sample Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f9;
+      color: #333;
+    }
+
+    header {
+      background: #4a90e2;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    nav {
+      background: #357ABD;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      padding: 0.7rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 3rem 1rem;
+      background: #eaf4ff;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      padding: 1rem;
+      width: 250px;
+      text-align: center;
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      background: #4a90e2;
+      color: white;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌐 My Sample HTML Page</h1>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Projects</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h2>Welcome to My Website</h2>
+    <p>This is a simple example of a responsive HTML page with some styling.</p>
+  </section>
+
+  <section class="container">
+    <div class="card">
+      <h3>💻 Project 1</h3>
+      <p>Short description of your project goes here.</p>
+    </div>
+    <div class="card">
+      <h3>📱 Project 2</h3>
+      <p>Another project description can be added here.</p>
+    </div>
+    <div class="card">
+      <h3>⚡ Project 3</h3>
+      <p>A brief summary about this project.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 My Website | Built with HTML & CSS</p>
+  </footer>
+
+</body>
+</html>
